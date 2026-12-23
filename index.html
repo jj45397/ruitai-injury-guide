@@ -3,118 +3,243 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, nofollow">
 <title>員工傷病保障暨保險申請指引｜瑞泰基金會</title>
 <style>
-:root{--bg:#fff8f1;--card:#fff;--ink:#3b2f2a;--sub:#7a6a60;--main:#d9622b;--main2:#f4a259;--soft:#ffe9d6;--line:#f0dccb;--green:#3f8f6b;--warn:#fff3cd;--warnb:#e8b923}
+:root{
+  --bg:#f6f9f3;--surface:#f0f5ec;--card:#fff;--text:#333;--heading:#222;--muted:#5f6770;
+  --primary:#5fab31;--primary-dark:#437722;--primary-darker:#386419;--primary-light:#9fcd83;--tint:#e4f1da;
+  --accent:#fdd100;--accent-soft:#fff9d9;--border:#e6e3dd;
+  --radius:.5rem;--radius-sm:.3125rem;--shadow:0 2px 12px rgba(0,0,0,.07);--container:1040px;
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
-a{color:var(--main)}
-header.hero{background:linear-gradient(135deg,#d9622b,#f4a259);color:#fff;padding:36px 20px 40px;text-align:center}
-.hero .org{font-size:14px;opacity:.95;line-height:1.6}
-.hero h1{font-size:26px;margin:14px 0 8px;letter-spacing:1px}
-.hero .dept{display:inline-block;background:rgba(255,255,255,.22);border-radius:20px;padding:4px 16px;font-size:14px}
-nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;padding:8px 10px;-webkit-overflow-scrolling:touch}
-nav a{display:inline-block;text-decoration:none;color:var(--ink);padding:6px 12px;margin-right:4px;border-radius:16px;font-size:14px;background:var(--soft)}
-main{max-width:860px;margin:0 auto;padding:12px 16px 60px}
-section{margin-top:28px}
-h2{font-size:21px;margin:0 0 12px;padding-left:10px;border-left:5px solid var(--main)}
-h3{font-size:17px;margin:18px 0 6px;color:var(--main)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:10px 0;box-shadow:0 2px 8px rgba(217,98,43,.06)}
-ul{padding-left:1.3em;margin:6px 0}
-li{margin:3px 0}
-.note{font-size:13.5px;color:var(--sub);margin-top:10px}
-.alert{background:var(--warn);border-left:5px solid var(--warnb);border-radius:10px;padding:12px 14px;margin:14px 0}
-.goals{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.goals div{background:var(--soft);border-radius:12px;padding:12px;font-size:15px}
-.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.chip{font:inherit;font-size:15px;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--ink)}
-.chip.on{border-color:var(--main);background:var(--soft);font-weight:700}
-#result{background:#fff;border:2px solid var(--main);border-radius:14px;padding:14px;margin-top:12px;min-height:60px}
-#result .tag{display:inline-block;background:var(--main);color:#fff;border-radius:14px;padding:2px 12px;margin:3px 4px 3px 0;font-size:14px}
-.jump{font:inherit;font-size:14px;border:1px solid var(--main);background:#fff;color:var(--main);border-radius:16px;padding:5px 12px;margin:4px 4px 0 0;cursor:pointer}
-table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:10px;overflow:hidden}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-th{background:var(--soft)}
-.steps{counter-reset:s;list-style:none;padding:0}
-.steps li{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0}
-.steps .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--main);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-.steps b{display:block}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
-.tab{flex:none;font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:16px;padding:6px 12px;cursor:pointer;color:var(--ink)}
-.tab.on{background:var(--main);color:#fff;border-color:var(--main)}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Helvetica Neue",Arial,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:16px;-webkit-text-size-adjust:100%}
+a{color:var(--primary-dark)}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 24px}
+.ic{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* navbar */
+.topnav{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--border)}
+.topnav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:56px}
+.brand{font-weight:700;color:var(--primary-darker);white-space:nowrap;font-size:16px;display:flex;align-items:center;gap:8px}
+.brand .dot{width:10px;height:10px;border-radius:50%;background:var(--primary)}
+.navlinks{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{flex:none;text-decoration:none;color:var(--text);font-size:15px;padding:6px 12px;border-radius:999px;transition:background .15s,color .15s}
+.navlinks a:hover{background:var(--surface);color:var(--primary-darker)}
+.navlinks a.on{background:var(--tint);color:var(--primary-darker);font-weight:700}
+
+/* hero */
+.hero{background:var(--primary-dark);background:linear-gradient(135deg,#437722 0%,#386419 100%);color:#fff}
+.hero .wrap{padding-top:40px;padding-bottom:44px}
+.hero .org{font-size:15px;line-height:1.6;color:#e4f1da;margin:0}
+.hero h1{text-wrap:balance;font-size:clamp(25px,2.2vw + 18px,40px);line-height:1.3;margin:12px 0 0;letter-spacing:1px;font-weight:700}
+.hero h1::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--accent);margin-top:14px}
+.hero .dept{display:inline-block;margin-top:18px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 16px;font-size:15px}
+
+/* sections */
+main{padding:8px 0 56px}
+section{padding-top:44px;scroll-margin-top:72px}
+h2{font-size:1.5rem;line-height:1.35;margin:0 0 18px;color:var(--heading);display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:6px;height:1.4em;border-radius:3px;background:var(--primary);flex:none}
+h3{font-size:1.05rem;margin:20px 0 6px;color:var(--primary-darker)}
+p{margin:6px 0}
+ul,ol{padding-left:1.3em;margin:6px 0}
+li{margin:4px 0}
+.lead{margin:0 0 16px}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.card>h3:first-child{margin-top:0;font-size:1.25rem;padding-bottom:10px;border-bottom:2px solid var(--tint)}
+
+/* purpose */
+.goals{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.goal{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border-radius:var(--radius);padding:14px;font-size:15px;line-height:1.55}
+.goal .ic{color:var(--primary-dark);width:1.4em;height:1.4em;margin-top:1px}
+
+/* quick */
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip{font:inherit;font-size:16px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);padding:13px 16px;min-height:52px;cursor:pointer;color:var(--text);transition:border-color .15s,background .15s}
+.chip .ic{color:var(--primary);opacity:0;transition:opacity .15s}
+.chip:hover{border-color:var(--primary);background:var(--surface)}
+.chip.on{border-color:var(--primary-dark);background:var(--tint);font-weight:700;color:var(--primary-darker)}
+.chip.on .ic{opacity:1;color:var(--primary-dark)}
+.chip:focus-visible,.tab:focus-visible,.jump:focus-visible,summary:focus-visible,.navlinks a:focus-visible,.call:focus-visible{outline:2px solid var(--primary-dark);outline-offset:2px}
+#result{background:#fff;border:2px solid var(--primary);border-radius:var(--radius);padding:20px 22px;margin-top:16px;min-height:72px}
+#result .hint{display:flex;align-items:center;gap:10px;color:var(--muted)}
+#result .hint .ic{color:var(--primary)}
+#result .tag{display:inline-block;background:var(--tint);color:var(--primary-darker);border-radius:999px;padding:3px 14px;margin:3px 6px 3px 0;font-size:15px;font-weight:600}
+#result .ttl{font-size:1.15rem;font-weight:700;color:var(--heading)}
+.jump{font:inherit;font-size:14px;border:1.5px solid var(--primary-dark);background:#fff;color:var(--primary-dark);border-radius:999px;padding:5px 14px;margin:6px 8px 0 0;cursor:pointer;transition:background .15s,color .15s}
+.jump:hover{background:var(--primary-dark);color:#fff}
+.sub{margin:28px 0 10px;font-size:1.05rem;color:var(--primary-darker)}
+.tbl-wrap{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff}
+th,td{border-bottom:1px solid var(--border);padding:11px 16px;text-align:left;vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--primary-dark);color:#fff;font-weight:600}
+tbody tr:nth-child(even) td{background:#fafcf8}
+td:first-child{width:38%}
+.card table{margin:10px 0;border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr;gap:12px}
+.steps li{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.steps .n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--primary-dark);color:#fff;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center}
+.steps b{display:block;font-size:1.05rem;color:var(--heading);margin-bottom:2px}
+.steps p{margin:0;font-size:15px}
+.alert{display:flex;gap:12px;align-items:flex-start;background:var(--accent-soft);border:1px solid #f0dc7a;border-left:6px solid var(--accent);border-radius:var(--radius);padding:14px 18px;margin-top:18px}
+.alert .ic{color:#8a6d00;width:1.5em;height:1.5em;margin-top:2px}
+
+/* occupational */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.two .card{padding:0;overflow:hidden}
+.two .card h3{margin:0;padding:12px 22px;background:var(--primary-dark);color:#fff;font-size:1.1rem;border:0}
+.two .card.alt h3{background:var(--primary);color:#16300a}
+.two .card ul{margin:0;padding:16px 22px 18px 42px}
+
+/* benefits */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tab{font:inherit;font-size:15px;border:1.5px solid var(--border);background:#fff;border-radius:999px;padding:7px 16px;cursor:pointer;color:var(--text);transition:all .15s}
+.tab:hover{border-color:var(--primary);background:var(--surface)}
+.tab.on{background:var(--primary-dark);border-color:var(--primary-dark);color:#fff;font-weight:700}
+.panels.all{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .panel{display:none}
 .panel.show{display:block}
-.big{display:flex;gap:10px;margin:10px 0}
-.big div{flex:1;background:var(--soft);border-radius:12px;padding:10px;text-align:center}
-.big strong{display:block;font-size:26px;color:var(--main)}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
-summary{cursor:pointer;font-weight:700}
-.contact{text-align:center}
-.call{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-size:20px;font-weight:700;border-radius:30px;padding:10px 26px;margin:8px 0}
-.links a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;text-decoration:none}
-footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
-@media(max-width:520px){.two,.goals,.chips{grid-template-columns:1fr}.hero h1{font-size:22px}}
+.big{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0}
+.big div{flex:1 1 180px;max-width:300px;background:var(--surface);border:1px solid #d8e6cd;border-radius:var(--radius);padding:14px 16px;text-align:center;font-size:15px;color:var(--text)}
+.big strong{display:block;font-size:2.2rem;line-height:1.25;color:var(--primary-dark);font-weight:700}
+
+/* faq */
+details{background:#fff;border:1px solid var(--border);border-radius:var(--radius);margin:10px 0;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;padding:15px 52px 15px 20px;list-style:none;position:relative;color:var(--heading)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:22px;top:50%;width:9px;height:9px;border-right:2.5px solid var(--primary-dark);border-bottom:2.5px solid var(--primary-dark);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary{color:var(--primary-darker);border-bottom:1px solid var(--border)}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details p{padding:12px 20px 16px;margin:0}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.contact{display:flex;flex-direction:column;justify-content:center;gap:6px}
+.contact .dept-name{font-size:1.15rem;font-weight:700;color:var(--heading);margin-top:8px}
+.call{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;background:var(--primary-dark);color:#fff;text-decoration:none;font-size:1.35rem;font-weight:700;border-radius:var(--radius-sm);padding:10px 24px;margin-top:6px;min-height:48px;transition:background .15s}
+.call:hover{background:var(--primary-darker)}
+.links{display:flex;flex-direction:column;gap:12px}
+.links h3{margin:0}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--border);border-left:5px solid var(--primary);border-radius:var(--radius);padding:12px 16px;text-decoration:none;color:var(--heading);font-weight:600;transition:background .15s,border-color .15s}
+.links a:hover{background:var(--surface);border-left-color:var(--primary-dark)}
+.links small{display:block;font-weight:400;color:var(--muted);font-size:13px;word-break:break-all}
+.links .ic{color:var(--primary-dark)}
+.closing{margin-top:20px;background:var(--tint);border:1px solid #cfe5c0;border-radius:var(--radius);padding:16px;text-align:center;color:var(--primary-darker);font-weight:700;font-size:1.05rem}
+footer{background:var(--primary-darker);color:#e4f1da;text-align:center;font-size:14px;padding:24px 16px;line-height:1.7}
+
+@media(min-width:1000px){
+  .steps{grid-template-columns:repeat(5,1fr)}
+  .steps li{flex-direction:column;gap:10px;padding:18px 16px}
+  .steps .n{width:40px;height:40px}
+}
+@media(max-width:900px){
+  .goals{grid-template-columns:1fr 1fr}
+  .panels.all,.contact-grid{grid-template-columns:1fr}
+  .brand span.long{display:none}
+}
+@media(max-width:700px){
+  .wrap{padding:0 16px}
+  .topnav .wrap{min-height:52px}
+  .brand{display:none}
+  .navlinks{margin:0 -16px;padding:0 16px;width:calc(100% + 32px)}
+  .navlinks a{padding:8px 13px}
+  .hero .wrap{padding-top:28px;padding-bottom:30px}
+  .hero .org{font-size:14px;text-wrap:balance}
+  section{padding-top:34px;scroll-margin-top:64px}
+  h2{font-size:1.3rem}
+  .goals,.chips,.two{grid-template-columns:1fr}
+  .card{padding:18px}
+  .two .card{padding:0}
+  th,td{padding:10px 12px;font-size:14.5px}
+  td:first-child{width:42%}
+  .big strong{font-size:2rem}
+  .call{align-self:stretch;justify-content:center}
+}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="org">財團法人嘉義縣私立瑞泰社會福利基金會<br>附設幸福居家長照機構</div>
-  <h1>員工傷病保障暨保險申請指引</h1>
-  <div class="dept">行政部　人事組</div>
-</header>
-<nav>
-  <a href="#purpose">指引目的</a><a href="#quick">情境速查</a><a href="#steps">處理步驟</a><a href="#oh">認識職災</a><a href="#benefits">保障詳解</a><a href="#faq">Q&amp;A</a><a href="#contact">諮詢窗口</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.5"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-pointer" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16V8M8.5 11.5L12 8l3.5 3.5"/></symbol>
+  <symbol id="i-sel" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<nav class="topnav" aria-label="區塊導覽">
+  <div class="wrap">
+    <div class="brand"><i class="dot"></i><span>瑞泰基金會<span class="long">｜員工傷病保障指引</span></span></div>
+    <div class="navlinks" id="navlinks">
+      <a href="#purpose">指引目的</a><a href="#quick">情境速查</a><a href="#steps">處理步驟</a><a href="#oh">認識職災</a><a href="#benefits">保障詳解</a><a href="#faq">Q&amp;A</a><a href="#contact">諮詢窗口</a>
+    </div>
+  </div>
 </nav>
-<main>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="org">財團法人嘉義縣私立瑞泰社會福利基金會　附設幸福居家長照機構</p>
+    <h1>員工傷病保障暨保險申請指引</h1>
+    <span class="dept">行政部　人事組</span>
+  </div>
+</header>
+
+<main class="wrap">
 
 <section id="purpose">
   <h2>指引目的</h2>
   <div class="card">
     <p>為使同仁充分了解自身保險保障及相關權益，於發生意外事故、疾病、職業傷害或職業病時，能即時取得協助，避免因不熟悉申請規定而影響自身權益，特彙整本指引。</p>
     <div class="goals">
-      <div>✅ 了解各項保險保障及適用情形</div>
-      <div>✅ 了解給付及理賠申請條件</div>
-      <div>✅ 掌握申請流程及應備文件</div>
-      <div>✅ 建立正確的傷病通報及諮詢觀念</div>
+      <div class="goal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>了解各項保險保障及適用情形</span></div>
+      <div class="goal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>了解給付及理賠申請條件</span></div>
+      <div class="goal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>掌握申請流程及應備文件</span></div>
+      <div class="goal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>建立正確的傷病通報及諮詢觀念</span></div>
     </div>
   </div>
 </section>
 
 <section id="quick">
   <h2>我遇到的狀況，可以申請什麼？</h2>
-  <p class="note" style="margin-top:0">點選下方情境，立即查看可評估的申請項目。</p>
+  <p class="lead">點選下方情境，立即查看可評估的申請項目。</p>
   <div class="chips" id="chips"></div>
-  <div id="result">👆 請先點選上方一個情境</div>
-  <h3>完整對照表</h3>
+  <div id="result" aria-live="polite"><div class="hint"><svg class="ic" aria-hidden="true"><use href="#i-pointer"/></svg><span>請先點選上方一個情境</span></div></div>
+  <h3 class="sub">完整對照表</h3>
+  <div class="tbl-wrap">
   <table>
     <thead><tr><th>發生情形</th><th>可評估申請的項目</th></tr></thead>
     <tbody id="tbl"></tbody>
   </table>
+  </div>
   <p class="note">※ 上述為可評估申請之項目，非代表一定符合給付或理賠條件，仍須依事故情形、法令及保單內容認定。</p>
 </section>
 
 <section id="steps">
   <h2>發生傷病時，我該怎麼做？</h2>
   <ol class="steps">
-    <li><span class="n">01</span><div><b>就醫治療</b>優先確保自身安全，並向醫師如實說明受傷原因及工作情形。</div></li>
-    <li><span class="n">02</span><div><b>通知主管及人事組</b>如涉及工作傷害或疑似職業病，應儘速通報。</div></li>
-    <li><span class="n">03</span><div><b>保留相關證明</b>診斷證明書、醫療收據、事故照片及相關紀錄。</div></li>
-    <li><span class="n">04</span><div><b>確認可申請項目</b>由人事組協助確認適用的保障及應備文件。</div></li>
-    <li><span class="n">05</span><div><b>提出申請及追蹤進度</b>備齊資料後送件，並追蹤審核結果。</div></li>
+    <li><span class="n">01</span><div><b>就醫治療</b><p>優先確保自身安全，並向醫師如實說明受傷原因及工作情形。</p></div></li>
+    <li><span class="n">02</span><div><b>通知主管及人事組</b><p>如涉及工作傷害或疑似職業病，應儘速通報。</p></div></li>
+    <li><span class="n">03</span><div><b>保留相關證明</b><p>診斷證明書、醫療收據、事故照片及相關紀錄。</p></div></li>
+    <li><span class="n">04</span><div><b>確認可申請項目</b><p>由人事組協助確認適用的保障及應備文件。</p></div></li>
+    <li><span class="n">05</span><div><b>提出申請及追蹤進度</b><p>備齊資料後送件，並追蹤審核結果。</p></div></li>
   </ol>
-  <div class="alert">💡 <b>提醒：</b>即使當下不確定是否屬於職災，也請先通知主管及人事組，切勿自行認定無法申請而放棄相關權益。</div>
+  <div class="alert"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg><div><b>提醒：</b>即使當下不確定是否屬於職災，也請先通知主管及人事組，切勿自行認定無法申請而放棄相關權益。</div></div>
 </section>
 
 <section id="oh">
   <h2>認識職業災害</h2>
-  <p>職業災害除了工作中發生的意外傷害，也可能包含因長期執行工作所造成的疾病。</p>
+  <p class="lead">職業災害除了工作中發生的意外傷害，也可能包含因長期執行工作所造成的疾病。</p>
   <div class="two">
-    <div class="card"><h3 style="margin-top:0">職業傷害</h3><ul>
+    <div class="card"><h3>職業傷害</h3><ul>
       <li>執行工作時跌倒、滑倒或受傷。</li><li>協助個案移位時造成拉傷。</li><li>工作中遭遇動物咬傷。</li><li>上下班途中發生交通事故。</li><li>居服員轉場途中發生交通事故。</li></ul></div>
-    <div class="card"><h3 style="margin-top:0">職業病</h3><ul>
+    <div class="card alt"><h3>職業病</h3><ul>
       <li>長期搬運或協助移位造成肌肉骨骼傷害。</li><li>長期重複性工作造成手腕、肩頸或腰部疾病。</li><li>因工作環境或職業暴露所引起之疾病。</li></ul></div>
   </div>
   <p class="note">※ 上述情形不一定直接認定為職業災害，仍須依工作關聯性、醫療診斷及相關規定審查認定。</p>
@@ -123,7 +248,7 @@ footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
 <section id="benefits">
   <h2>各項保障與給付詳解</h2>
   <div class="tabs" id="tabs"></div>
-
+  <div class="panels" id="panels">
   <div class="panel" id="p0">
     <div class="card"><h3 style="margin-top:0">① 勞工職業災害保險－醫療給付</h3>
       <h3>適用情形</h3><p>因職業傷害或職業病需要門診或住院治療者。</p>
@@ -208,6 +333,7 @@ footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
       <p>如有相關需求，可先洽人事組協助了解申請資格及轉介管道。</p>
     </div>
   </div>
+  </div>
 </section>
 
 <section id="faq">
@@ -224,21 +350,24 @@ footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
 
 <section id="contact">
   <h2>諮詢窗口及相關資訊</h2>
-  <div class="card contact">
-    <p>如遇傷病、意外事故或有任何保險給付及理賠相關疑問，請主動向所屬主管或人事組聯繫。</p>
-    <b>行政部　人事組</b><br>
-    <a class="call" href="tel:052857470">📞 05-2857470</a>
+  <div class="contact-grid">
+    <div class="card contact">
+      <p>如遇傷病、意外事故或有任何保險給付及理賠相關疑問，請主動向所屬主管或人事組聯繫。</p>
+      <div class="dept-name">行政部　人事組</div>
+      <a class="call" href="tel:052857470"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>05-2857470</a>
+    </div>
+    <div class="links">
+      <h3>相關資訊查詢</h3>
+      <a href="https://www.bli.gov.tw/" target="_blank" rel="noopener"><span>勞動部勞工保險局<small>https://www.bli.gov.tw/</small></span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg></a>
+      <a href="https://edesk.bli.gov.tw/" target="_blank" rel="noopener"><span>勞保局e化服務系統<small>https://edesk.bli.gov.tw/</small></span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg></a>
+      <a href="https://www.osha.gov.tw/" target="_blank" rel="noopener"><span>勞動部職業安全衛生署<small>https://www.osha.gov.tw/</small></span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg></a>
+    </div>
   </div>
-  <h3>相關資訊查詢</h3>
-  <div class="links">
-    <a href="https://www.bli.gov.tw/" target="_blank" rel="noopener">勞動部勞工保險局<br><small>https://www.bli.gov.tw/</small></a>
-    <a href="https://edesk.bli.gov.tw/" target="_blank" rel="noopener">勞保局e化服務系統<br><small>https://edesk.bli.gov.tw/</small></a>
-    <a href="https://www.osha.gov.tw/" target="_blank" rel="noopener">勞動部職業安全衛生署<br><small>https://www.osha.gov.tw/</small></a>
-  </div>
-  <div class="alert" style="text-align:center"><b>請勿因不了解申請規定，而忽略自身應有的權益。</b></div>
+  <div class="closing">請勿因不了解申請規定，而忽略自身應有的權益。</div>
 </section>
 </main>
-<footer>財團法人嘉義縣私立瑞泰社會福利基金會 附設幸福居家長照機構<br>行政部　人事組</footer>
+
+<footer>財團法人嘉義縣私立瑞泰社會福利基金會　附設幸福居家長照機構<br>行政部　人事組</footer>
 
 <script>
 var NAMES=["職災醫療給付","職災傷病給付","職災住院照護補助","勞保普通傷病給付","團體保險","雇主責任險","失能給付","職能復健及重返職場補助"];
@@ -252,26 +381,40 @@ var S=[
  {t:"傷病造成永久失能",i:"勞保或職災保險失能給付、商業保險",j:[6,4],n:"須經醫療診斷及勞保局審定，長期疼痛不代表一定符合資格。"},
  {t:"職災後需要復健或協助復工",i:"職能復健津貼及相關補助",j:[7],n:"可先洽人事組協助了解申請資格及轉介管道。"}
 ];
-var chips=document.getElementById("chips"),tbl=document.getElementById("tbl"),res=document.getElementById("result"),tabs=document.getElementById("tabs");
+
+var chips=document.getElementById("chips"),tbl=document.getElementById("tbl"),res=document.getElementById("result"),tabs=document.getElementById("tabs"),panelsBox=document.getElementById("panels");
+var CHECK='<svg class="ic" aria-hidden="true"><use href="#i-sel"/></svg>';
 S.forEach(function(s,k){
-  var b=document.createElement("button");b.className="chip";b.textContent=s.t;b.onclick=function(){
+  var b=document.createElement("button");b.className="chip";b.type="button";b.innerHTML="<span>"+s.t+"</span>"+CHECK;b.onclick=function(){
     [].forEach.call(chips.children,function(c){c.classList.remove("on")});b.classList.add("on");
-    var h="<b>"+s.t+"</b><br><p style='margin:8px 0 4px'>可評估申請的項目：</p>";
+    var h="<div class='ttl'>"+s.t+"</div><p style='margin:8px 0 4px'>可評估申請的項目：</p>";
     s.i.split("、").forEach(function(x){h+="<span class='tag'>"+x+"</span>"});
-    h+="<p class='note' style='margin:8px 0'>"+s.n+"　※ 非代表一定符合給付或理賠條件，仍須依事故情形、法令及保單內容認定。</p><div>看詳細說明：";
-    s.j.forEach(function(j){h+="<button class='jump' data-j='"+j+"'>"+NAMES[j]+"</button>"});
+    h+="<p class='note' style='margin:10px 0'>"+s.n+"　※ 非代表一定符合給付或理賠條件，仍須依事故情形、法令及保單內容認定。</p><div>看詳細說明：";
+    s.j.forEach(function(j){h+="<button type='button' class='jump' data-j='"+j+"'>"+NAMES[j]+"</button>"});
     h+="</div>";res.innerHTML=h;
     [].forEach.call(res.querySelectorAll(".jump"),function(e){e.onclick=function(){showTab(+e.getAttribute("data-j"));document.getElementById("benefits").scrollIntoView()}});
   };chips.appendChild(b);
   var tr=document.createElement("tr");tr.innerHTML="<td>"+s.t+"</td><td>"+s.i+"</td>";tbl.appendChild(tr);
 });
-var all=document.createElement("button");all.className="tab";all.textContent="全部檢視";all.onclick=function(){showTab(-1)};tabs.appendChild(all);
-NAMES.forEach(function(n,k){var b=document.createElement("button");b.className="tab";b.textContent=n;b.onclick=function(){showTab(k)};tabs.appendChild(b)});
+var all=document.createElement("button");all.type="button";all.className="tab";all.textContent="全部檢視";all.onclick=function(){showTab(-1)};tabs.appendChild(all);
+NAMES.forEach(function(n,k){var b=document.createElement("button");b.type="button";b.className="tab";b.textContent=n;b.onclick=function(){showTab(k)};tabs.appendChild(b)});
 function showTab(k){
   for(var i=0;i<8;i++){document.getElementById("p"+i).classList.toggle("show",k===-1||k===i)}
+  panelsBox.classList.toggle("all",k===-1);
   [].forEach.call(tabs.children,function(t,idx){t.classList.toggle("on",idx===k+1)});
 }
 showTab(0);
+var navlinks=document.getElementById("navlinks");
+var links=[].slice.call(document.querySelectorAll("#navlinks a"));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+function spy(){
+  var y=window.scrollY+120,cur=0;
+  secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+  if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=secs.length-1;
+  links.forEach(function(a,i){a.classList.toggle("on",i===cur)});
+  var on=links[cur];if(on&&navlinks.scrollWidth>navlinks.clientWidth){navlinks.scrollTo({left:on.offsetLeft-navlinks.clientWidth/2+on.offsetWidth/2})}
+}
+window.addEventListener("scroll",spy,{passive:true});window.addEventListener("resize",spy);spy();
 </script>
 </body>
 </html>
