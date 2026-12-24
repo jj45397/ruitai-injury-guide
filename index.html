@@ -52,11 +52,6 @@ li{margin:4px 0}
 .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .card>h3:first-child{margin-top:0;font-size:1.25rem;padding-bottom:10px;border-bottom:2px solid var(--tint)}
 
-/* purpose */
-.goals{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
-.goal{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border-radius:var(--radius);padding:14px;font-size:15px;line-height:1.55}
-.goal .ic{color:var(--primary-dark);width:1.4em;height:1.4em;margin-top:1px}
-
 /* quick */
 .chips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .chip{font:inherit;font-size:16px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);padding:13px 16px;min-height:52px;cursor:pointer;color:var(--text);transition:border-color .15s,background .15s}
@@ -140,7 +135,6 @@ footer{background:var(--primary-darker);color:#e4f1da;text-align:center;font-siz
   .steps .n{width:40px;height:40px}
 }
 @media(max-width:900px){
-  .goals{grid-template-columns:1fr 1fr}
   .panels.all,.contact-grid{grid-template-columns:1fr}
   .brand span.long{display:none}
 }
@@ -154,7 +148,7 @@ footer{background:var(--primary-darker);color:#e4f1da;text-align:center;font-siz
   .hero .org{font-size:14px;text-wrap:balance}
   section{padding-top:34px;scroll-margin-top:64px}
   h2{font-size:1.3rem}
-  .goals,.chips,.two{grid-template-columns:1fr}
+  .chips,.two{grid-template-columns:1fr}
   .card{padding:18px}
   .two .card{padding:0}
   th,td{padding:10px 12px;font-size:14.5px}
@@ -178,7 +172,7 @@ footer{background:var(--primary-darker);color:#e4f1da;text-align:center;font-siz
   <div class="wrap">
     <div class="brand"><i class="dot"></i><span>瑞泰基金會<span class="long">｜員工傷病保障指引</span></span></div>
     <div class="navlinks" id="navlinks">
-      <a href="#purpose">指引目的</a><a href="#quick">情境速查</a><a href="#steps">處理步驟</a><a href="#oh">認識職災</a><a href="#benefits">保障詳解</a><a href="#faq">Q&amp;A</a><a href="#contact">諮詢窗口</a>
+      <a href="#quick" class="on">情境速查</a><a href="#steps">處理步驟</a><a href="#oh">認識職災</a><a href="#benefits">保障詳解</a><a href="#faq">Q&amp;A</a><a href="#contact">諮詢窗口</a>
     </div>
   </div>
 </nav>
@@ -192,19 +186,6 @@ footer{background:var(--primary-darker);color:#e4f1da;text-align:center;font-siz
 </header>
 
 <main class="wrap">
-
-<section id="purpose">
-  <h2>指引目的</h2>
-  <div class="card">
-    <p>為使同仁充分了解自身保險保障及相關權益，於發生意外事故、疾病、職業傷害或職業病時，能即時取得協助，避免因不熟悉申請規定而影響自身權益，特彙整本指引。</p>
-    <div class="goals">
-      <div class="goal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>了解各項保險保障及適用情形</span></div>
-      <div class="goal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>了解給付及理賠申請條件</span></div>
-      <div class="goal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>掌握申請流程及應備文件</span></div>
-      <div class="goal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>建立正確的傷病通報及諮詢觀念</span></div>
-    </div>
-  </div>
-</section>
 
 <section id="quick">
   <h2>我遇到的狀況，可以申請什麼？</h2>
